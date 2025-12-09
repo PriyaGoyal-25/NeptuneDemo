@@ -1,0 +1,992 @@
+{
+	"id": "ac503d94-4c8b-4cf8-a83f-46892bedd469",
+	"createdAt": "2025-12-03T15:54:22.000Z",
+	"createdBy": "admin",
+	"objects": [
+		{
+			"fieldNo": "2f132d40-8df7-46be-fd05-031b71359424",
+			"fieldName": "App",
+			"fieldParent": 0,
+			"fieldType": "sap.m.App",
+			"script": "",
+			"customComponent": false,
+			"request": [],
+			"response": [],
+			"attributes": [],
+			"data": [
+				{
+					"fieldNo": "dc65c55b-80d6-48c1-e80e-bfa65672d0b7",
+					"fieldName": "Page1",
+					"fieldParent": "2f132d40-8df7-46be-fd05-031b71359424",
+					"fieldType": "sap.m.Page",
+					"script": "",
+					"customComponent": false,
+					"request": [],
+					"response": [],
+					"attributes": [
+						{
+							"attribute": "title",
+							"grouping": "Properties",
+							"value": "Page 1",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "showNavButton",
+							"grouping": "Properties",
+							"value": "false",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "titleAlignment",
+							"grouping": "Properties",
+							"value": "Center",
+							"script": "",
+							"translation": []
+						}
+					],
+					"data": [
+						{
+							"fieldNo": "2cd3ecc0-edb9-4ef3-9dd3-b9d828e4f331",
+							"fieldName": "AddTaskButton",
+							"fieldParent": "dc65c55b-80d6-48c1-e80e-bfa65672d0b7",
+							"fieldType": "sap.m.Button",
+							"script": "",
+							"customComponent": false,
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "press",
+									"grouping": "Events",
+									"value": "App.to(Page);",
+									"script": "App.to(Page);",
+									"translation": []
+								},
+								{
+									"attribute": "text",
+									"grouping": "Properties",
+									"value": "Add Task",
+									"script": "",
+									"translation": []
+								},
+								{
+									"attribute": "icon",
+									"grouping": "Properties",
+									"value": "sap-icon://add-activity",
+									"script": "",
+									"translation": []
+								},
+								{
+									"attribute": "textDirection",
+									"grouping": "Properties",
+									"value": "Inherit",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": []
+						},
+						{
+							"fieldNo": "f5abf626-02b0-45e8-fea1-a59a871b835a",
+							"fieldName": "Table",
+							"fieldParent": "dc65c55b-80d6-48c1-e80e-bfa65672d0b7",
+							"fieldType": "sap.m.Table",
+							"script": "",
+							"customComponent": false,
+							"bindingValue": "taskmanagertable2>taskmanagertable",
+							"bindingType": "h",
+							"bindingSource": "API",
+							"bindingParentID": "332c4eaa-51c5-4576-810b-cdb0fe73cbb1",
+							"bindingPathID": "4c2bbf3d-a34c-4de9-aaf0-5052cae681a2",
+							"request": [],
+							"response": [],
+							"attributes": [],
+							"data": [
+								{
+									"fieldNo": "13b54a21-600d-4a42-9f52-8421c7f2f9f7",
+									"fieldName": "colTableTaskName",
+									"fieldParent": "f5abf626-02b0-45e8-fea1-a59a871b835a",
+									"fieldType": "sap.m.Column",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [],
+									"data": [
+										{
+											"fieldNo": "640ad20c-b995-4372-a885-716244cdc45b",
+											"fieldName": "colHTableTaskName",
+											"fieldParent": "13b54a21-600d-4a42-9f52-8421c7f2f9f7",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"customComponent": false,
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "TaskName",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										}
+									]
+								},
+								{
+									"fieldNo": "bdbf34fb-8cc7-437b-b0ee-83b1dbcbf006",
+									"fieldName": "colTablePriority",
+									"fieldParent": "f5abf626-02b0-45e8-fea1-a59a871b835a",
+									"fieldType": "sap.m.Column",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [],
+									"data": [
+										{
+											"fieldNo": "aaa2602b-4571-4906-b30d-64637051cf25",
+											"fieldName": "colHTablePriority",
+											"fieldParent": "bdbf34fb-8cc7-437b-b0ee-83b1dbcbf006",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"customComponent": false,
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Priority",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										}
+									]
+								},
+								{
+									"fieldNo": "fba7ce97-46c7-457b-d429-b8c79786cd2e",
+									"fieldName": "colTableStatus",
+									"fieldParent": "f5abf626-02b0-45e8-fea1-a59a871b835a",
+									"fieldType": "sap.m.Column",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [],
+									"data": [
+										{
+											"fieldNo": "4d2a51a0-5386-4066-847f-12d40acdee94",
+											"fieldName": "colHTableStatus",
+											"fieldParent": "fba7ce97-46c7-457b-d429-b8c79786cd2e",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"customComponent": false,
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Status",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										}
+									]
+								},
+								{
+									"fieldNo": "81ff9a3a-0d9e-49f2-803b-d8390cff9b41",
+									"fieldName": "colItemTable",
+									"fieldParent": "f5abf626-02b0-45e8-fea1-a59a871b835a",
+									"fieldType": "sap.m.ColumnListItem",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "press",
+											"grouping": "Events",
+											"value": "Anonymous Function",
+											"script": "file://event/sap.m.ColumnListItem/colItemTable/press.js",
+											"language": "javascript",
+											"translation": []
+										},
+										{
+											"attribute": "type",
+											"grouping": "Properties",
+											"value": "Active",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "a2684e52-236c-4c92-9a04-648cf10399fb",
+											"fieldName": "txtTableTaskName",
+											"fieldParent": "81ff9a3a-0d9e-49f2-803b-d8390cff9b41",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"customComponent": false,
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "{TaskName}",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "c8caddff-baa0-40cb-fc21-92f3fd91a61e",
+											"fieldName": "txtTablePriority",
+											"fieldParent": "81ff9a3a-0d9e-49f2-803b-d8390cff9b41",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"customComponent": false,
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "{Priority}",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "0b923c41-4d33-44c7-ac1a-c960b00e3a2d",
+											"fieldName": "txtTableStatus",
+											"fieldParent": "81ff9a3a-0d9e-49f2-803b-d8390cff9b41",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"customComponent": false,
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "{Status}",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"fieldNo": "63315af6-c13a-43e9-f492-a37587f48bbc",
+					"fieldName": "Page2",
+					"fieldParent": "2f132d40-8df7-46be-fd05-031b71359424",
+					"fieldType": "sap.m.Page",
+					"script": "",
+					"customComponent": false,
+					"request": [],
+					"response": [],
+					"attributes": [
+						{
+							"attribute": "navButtonPress",
+							"grouping": "Events",
+							"value": "Anonymous Function",
+							"script": "App.backToPage(Page1);",
+							"language": "javascript",
+							"translation": []
+						},
+						{
+							"attribute": "title",
+							"grouping": "Properties",
+							"value": "Task Details page 2",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "showNavButton",
+							"grouping": "Properties",
+							"value": "true",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "titleAlignment",
+							"grouping": "Properties",
+							"value": "Center",
+							"script": "",
+							"translation": []
+						}
+					],
+					"data": [
+						{
+							"fieldNo": "e5d00f39-3b09-46cd-c7c8-0e16d816b0fa",
+							"fieldName": "SimpleForm1",
+							"fieldParent": "63315af6-c13a-43e9-f492-a37587f48bbc",
+							"fieldType": "sap.ui.layout.form.SimpleForm",
+							"script": "",
+							"customComponent": false,
+							"bindingValue": "taskmanagertable2>taskmanagertable",
+							"bindingType": "u",
+							"bindingSource": "API",
+							"bindingParentID": "332c4eaa-51c5-4576-810b-cdb0fe73cbb1",
+							"bindingPathID": "4c2bbf3d-a34c-4de9-aaf0-5052cae681a2",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "editable",
+									"grouping": "Properties",
+									"value": "true",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "0e51b6af-7b6c-41ef-e2c8-05af55a65118",
+									"fieldName": "lblSimpleForm1TaskName",
+									"fieldParent": "e5d00f39-3b09-46cd-c7c8-0e16d816b0fa",
+									"fieldType": "sap.m.Label",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "TaskName",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "1f1a5ba1-7970-44af-b997-422608a11f87",
+									"fieldName": "inSimpleForm1TaskName",
+									"fieldParent": "e5d00f39-3b09-46cd-c7c8-0e16d816b0fa",
+									"fieldType": "sap.m.Input",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "value",
+											"grouping": "Properties",
+											"value": "{/TaskName}",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "e9905212-bc6d-461c-fe52-485efbfe1a3c",
+									"fieldName": "lblSimpleForm1Priority",
+									"fieldParent": "e5d00f39-3b09-46cd-c7c8-0e16d816b0fa",
+									"fieldType": "sap.m.Label",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "Priority",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "73a0dc8f-40fd-4e7d-a45e-d305199e9d6b",
+									"fieldName": "inSimpleForm1Priority",
+									"fieldParent": "e5d00f39-3b09-46cd-c7c8-0e16d816b0fa",
+									"fieldType": "sap.m.Input",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "value",
+											"grouping": "Properties",
+											"value": "{/Priority}",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								}
+							]
+						},
+						{
+							"fieldNo": "fcd76b52-016c-4577-9774-159edd1a3cb3",
+							"fieldName": "oBarFooter1",
+							"fieldParent": "63315af6-c13a-43e9-f492-a37587f48bbc",
+							"fieldType": "sap.m.Bar",
+							"script": "",
+							"customComponent": false,
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "position",
+									"grouping": "Parent",
+									"value": "addContent",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "10650983-e96b-46e7-b3a5-fbfc25cfa9d6",
+									"fieldName": "Middle",
+									"fieldParent": "fcd76b52-016c-4577-9774-159edd1a3cb3",
+									"fieldType": "neptune.BarContent",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "position",
+											"grouping": "Parent",
+											"value": "ContentMiddle",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "e1b56ea8-f922-4b80-a4c6-3b2d33a9b486",
+											"fieldName": "Update",
+											"fieldParent": "10650983-e96b-46e7-b3a5-fbfc25cfa9d6",
+											"fieldType": "sap.m.Button",
+											"script": "",
+											"customComponent": false,
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "press",
+													"grouping": "Events",
+													"value": "Anonymous Function",
+													"script": "file://event/sap.m.Button/Update/press.script",
+													"translation": []
+												},
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Update",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "type",
+													"grouping": "Properties",
+													"value": "Accept",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "5b4a5031-a774-428c-e3b4-30630f6ace11",
+											"fieldName": "Delete",
+											"fieldParent": "10650983-e96b-46e7-b3a5-fbfc25cfa9d6",
+											"fieldType": "sap.m.Button",
+											"script": "",
+											"customComponent": false,
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "press",
+													"grouping": "Events",
+													"value": "Anonymous Function",
+													"script": "file://event/sap.m.Button/Delete/press.js",
+													"language": "javascript",
+													"translation": []
+												},
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Delete",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "type",
+													"grouping": "Properties",
+													"value": "Attention",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "29dd7b68-471c-46a0-fb3a-65c5e44cbf63",
+											"fieldName": "MarkAsCompleted",
+											"fieldParent": "10650983-e96b-46e7-b3a5-fbfc25cfa9d6",
+											"fieldType": "sap.m.Button",
+											"script": "",
+											"customComponent": false,
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Mark as completed",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "type",
+													"grouping": "Properties",
+													"value": "Emphasized",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"fieldNo": "abc47ff4-62a1-4f27-effb-6a31b2a03a01",
+					"fieldName": "Page",
+					"fieldParent": "2f132d40-8df7-46be-fd05-031b71359424",
+					"fieldType": "sap.m.Page",
+					"script": "",
+					"customComponent": false,
+					"request": [],
+					"response": [],
+					"attributes": [
+						{
+							"attribute": "title",
+							"grouping": "Properties",
+							"value": "Task Manager",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "titleAlignment",
+							"grouping": "Properties",
+							"value": "Center",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "navButtonPress",
+							"grouping": "Events",
+							"value": "App.backToPage(Page1);",
+							"script": "App.backToPage(Page1);",
+							"translation": []
+						},
+						{
+							"attribute": "showNavButton",
+							"grouping": "Properties",
+							"value": "true",
+							"script": "",
+							"translation": []
+						}
+					],
+					"data": [
+						{
+							"fieldNo": "6b4c324c-adb3-4d80-eb94-419ccbc7fae3",
+							"fieldName": "SimpleForm",
+							"fieldParent": "abc47ff4-62a1-4f27-effb-6a31b2a03a01",
+							"fieldType": "sap.ui.layout.form.SimpleForm",
+							"script": "",
+							"customComponent": false,
+							"bindingValue": "taskmanagertable2>taskmanagertable",
+							"bindingType": "u",
+							"bindingSource": "API",
+							"bindingParentID": "332c4eaa-51c5-4576-810b-cdb0fe73cbb1",
+							"bindingPathID": "4c2bbf3d-a34c-4de9-aaf0-5052cae681a2",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "editable",
+									"grouping": "Properties",
+									"value": "true",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "ab197819-b3ee-4556-90a8-fed2c52310ce",
+									"fieldName": "lblSimpleFormTaskName",
+									"fieldParent": "6b4c324c-adb3-4d80-eb94-419ccbc7fae3",
+									"fieldType": "sap.m.Label",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "TaskName",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "required",
+											"grouping": "Properties",
+											"value": "true",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "bb569e3d-23f3-4350-818e-e6ebb829fad7",
+									"fieldName": "inSimpleFormTaskName",
+									"fieldParent": "6b4c324c-adb3-4d80-eb94-419ccbc7fae3",
+									"fieldType": "sap.m.Input",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "value",
+											"grouping": "Properties",
+											"value": "{/TaskName}",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "placeholder",
+											"grouping": "Properties",
+											"value": "Enter task here",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "72bbee93-489f-45d2-f7a2-517867bede6c",
+									"fieldName": "lblSimpleFormPriority",
+									"fieldParent": "6b4c324c-adb3-4d80-eb94-419ccbc7fae3",
+									"fieldType": "sap.m.Label",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "Priority",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "required",
+											"grouping": "Properties",
+											"value": "true",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "7d25d282-9ac2-4cb9-ae47-8ac34e38d37d",
+									"fieldName": "inSimpleFormPriority",
+									"fieldParent": "6b4c324c-adb3-4d80-eb94-419ccbc7fae3",
+									"fieldType": "sap.m.Input",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "value",
+											"grouping": "Properties",
+											"value": "{/Priority}",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "placeholder",
+											"grouping": "Properties",
+											"value": "Low / Medium / High",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								}
+							]
+						},
+						{
+							"fieldNo": "9c9f1172-2f42-4c30-f443-57b176141b7d",
+							"fieldName": "oBarFooter",
+							"fieldParent": "abc47ff4-62a1-4f27-effb-6a31b2a03a01",
+							"fieldType": "sap.m.Bar",
+							"script": "",
+							"customComponent": false,
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "position",
+									"grouping": "Parent",
+									"value": "addContent",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "bb0dad4d-56bd-4546-f241-cc310991d00f",
+									"fieldName": "Middle",
+									"fieldParent": "9c9f1172-2f42-4c30-f443-57b176141b7d",
+									"fieldType": "neptune.BarContent",
+									"script": "",
+									"customComponent": false,
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "position",
+											"grouping": "Parent",
+											"value": "ContentMiddle",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "21cd77dd-befb-4514-a4c1-d5b334f3b9c2",
+											"fieldName": "Button",
+											"fieldParent": "bb0dad4d-56bd-4546-f241-cc310991d00f",
+											"fieldType": "sap.m.Button",
+											"script": "",
+											"customComponent": false,
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "press",
+													"grouping": "Events",
+													"value": "Anonymous Function",
+													"script": "file://event/sap.m.Button/Button/press.js",
+													"language": "javascript",
+													"translation": []
+												},
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Submit",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "type",
+													"grouping": "Properties",
+													"value": "Accept",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"fieldNo": 99999,
+			"data": [
+				{
+					"fieldNo": "d3669dc0-b347-474d-b32b-5c47dd33a730",
+					"fieldName": "RestAPIUpdate",
+					"fieldParent": 99999,
+					"fieldType": "neptune.restapi",
+					"script": "",
+					"customComponent": false,
+					"restSource": "332c4eaa-51c5-4576-810b-cdb0fe73cbb1",
+					"restOperation": "73db9dc3-29d9-415f-98ba-a67dd0d1d928",
+					"request": [],
+					"response": [],
+					"attributes": [],
+					"data": []
+				},
+				{
+					"fieldNo": "35690103-d1f4-4b87-b0a9-ed16d6d78241",
+					"fieldName": "RestAPIDelete",
+					"fieldParent": 99999,
+					"fieldType": "neptune.restapi",
+					"script": "",
+					"customComponent": false,
+					"restSource": "332c4eaa-51c5-4576-810b-cdb0fe73cbb1",
+					"restOperation": "08a02fd9-c825-4776-a415-90ced3b9854c",
+					"request": [],
+					"response": [],
+					"attributes": [],
+					"data": []
+				},
+				{
+					"fieldNo": "0806afd2-53fa-4fb2-bbec-560c04e9e7f6",
+					"fieldName": "RestAPIPost",
+					"fieldParent": 99999,
+					"fieldType": "neptune.restapi",
+					"script": "",
+					"customComponent": false,
+					"restSource": "332c4eaa-51c5-4576-810b-cdb0fe73cbb1",
+					"restOperation": "73db9dc3-29d9-415f-98ba-a67dd0d1d928",
+					"request": [],
+					"response": [],
+					"attributes": [
+						{
+							"attribute": "ajaxSuccess",
+							"grouping": "Events",
+							"value": "Anonymous Function",
+							"script": "file://event/neptune.restapi/RestAPIPost/ajaxSuccess.js",
+							"language": "javascript",
+							"translation": []
+						}
+					],
+					"data": []
+				},
+				{
+					"fieldNo": "c4925ab9-e478-46c3-8dd3-7e5ff64c2776",
+					"fieldName": "RestAPIGet",
+					"fieldParent": 99999,
+					"fieldType": "neptune.restapi",
+					"script": "",
+					"customComponent": false,
+					"restSource": "332c4eaa-51c5-4576-810b-cdb0fe73cbb1",
+					"restOperation": "90469665-bcb7-41da-a533-3741b004b494",
+					"request": [],
+					"response": [
+						{
+							"status": 200,
+							"dataId": "4c2bbf3d-a34c-4de9-aaf0-5052cae681a2",
+							"modelFieldNo": "f5abf626-02b0-45e8-fea1-a59a871b835a"
+						}
+					],
+					"attributes": [
+						{
+							"attribute": "setInitLoad",
+							"grouping": "Model",
+							"value": "online",
+							"script": "",
+							"translation": []
+						}
+					],
+					"data": []
+				},
+				{
+					"fieldNo": "f8e7b099-528d-400d-e848-e9d6325aed15",
+					"fieldName": "Javascript",
+					"fieldParent": 99999,
+					"fieldType": "neptune.Script",
+					"script": "file://script/neptune.Script/Javascript.js",
+					"customComponent": false,
+					"request": [],
+					"response": [],
+					"attributes": [],
+					"data": []
+				}
+			]
+		},
+		{
+			"fieldNo": 99998,
+			"data": []
+		}
+	],
+	"componentInterface": [],
+	"ver": "25.12.09.1508",
+	"application": "taskmanager",
+	"title": "",
+	"description": "",
+	"enableFileStorage": false,
+	"enableManifest": false,
+	"enableStylesheet": false,
+	"enableObfuscate": false,
+	"onlyRunLaunchpad": false,
+	"disabled": false,
+	"loadLaunchpadCode": null,
+	"loadApplicationCode": null,
+	"appType": "A",
+	"ui5_m": true,
+	"ui5_f": false,
+	"ui5_table": false,
+	"ui5_tnt": false,
+	"ui5_uxap": false,
+	"ui5_chart": false,
+	"ui5_theme": "sap_horizon",
+	"ui5_version": "",
+	"ui5_language": null,
+	"ui5_url": "",
+	"cus_theme": "",
+	"css": "",
+	"compiledCss": null,
+	"header": "",
+	"manifest": "",
+	"globalScript": null,
+	"deleted": false,
+	"libHighchart": false,
+	"libHighmap": false,
+	"publicAccess": false,
+	"ui5_bootstrap": false,
+	"ui5_ionic": false,
+	"useV2AppHandler": false,
+	"compilerTarget": 3,
+	"tabWidth": null,
+	"printWidth": null,
+	"generateVersionOnActivation": false,
+	"activationHistoryCount": 0,
+	"package": "b67de352-4ab3-43bd-963c-2d44dea3901f",
+	"apis": [
+		{
+			"id": "332c4eaa-51c5-4576-810b-cdb0fe73cbb1",
+			"name": "taskmanagertable2",
+			"ver": "25.12.09.1023"
+		}
+	]
+}
