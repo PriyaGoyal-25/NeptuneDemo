@@ -28,11 +28,22 @@ function updateTask() {
 
 function deleteTask() {
     let idValue = modelSimpleForm1.getData().id;
-    console.log(idValue);
     apiRestAPIDelete({
         parameters: {
-            id: idValue
+            where: JSON.stringify ({"id" : `${idValue}` })
         }
     });
 }
 
+function markAsCompleted() {
+    let finalData = {};
+    finalData.id = modelSimpleForm1.getData().id;
+
+    finalData.Status = "Completed";
+
+     var options = {
+        data: finalData
+    };
+ 
+    apiRestAPIUpdate(options);
+}

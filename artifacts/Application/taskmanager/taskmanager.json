@@ -573,6 +573,14 @@
 													"value": "Emphasized",
 													"script": "",
 													"translation": []
+												},
+												{
+													"attribute": "press",
+													"grouping": "Events",
+													"value": "Anonymous Function",
+													"script": "file://event/sap.m.Button/MarkAsCompleted/press.js",
+													"language": "javascript",
+													"translation": []
 												}
 											],
 											"data": []
@@ -940,7 +948,7 @@
 		}
 	],
 	"componentInterface": [],
-	"ver": "25.12.09.1508",
+	"ver": "25.12.10.1419",
 	"application": "taskmanager",
 	"title": "",
 	"description": "",
